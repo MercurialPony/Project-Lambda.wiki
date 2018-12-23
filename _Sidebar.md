@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/deKtnvB.png)
-About
+[[About|About]]
 ### Gameplay
 Blocks
 Items

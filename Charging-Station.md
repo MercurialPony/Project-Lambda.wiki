@@ -1,2 +1,2 @@
 ![](https://i.imgur.com/OZiueg5.png)
-## Usage
+The charging station is a wall-mounted device that can be used to slowly replenish the user's suit power by holding the 'use' key. They have a limited capacity of 70 power and cannot be reused after being depleted.

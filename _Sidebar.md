@@ -1,4 +1,4 @@
-![](https://i.imgur.com/deKtnvB.png)
+[Imgur](https://i.imgur.com/deKtnvB.png)
 [[Home]]
 ### Gameplay
 [[Blocks]]  

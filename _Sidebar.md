@@ -1,5 +1,5 @@
 Logo
 
-Gameplay:
+Gameplay
 
-Development:
+Development

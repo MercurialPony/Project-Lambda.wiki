@@ -1,1 +1,2 @@
 Project Lambda is as much a feature rich and comprehensive mod as it is a narrow, but practical and thorough modding API. The API was designed out necessity to overcome some of vanilla's limitations as well as provide compatibility with other mods. Lots of other small, but extremely handy utilities are included with the mod as well.
+## The using API

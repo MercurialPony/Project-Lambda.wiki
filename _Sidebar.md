@@ -1,8 +1,8 @@
 ![](https://i.imgur.com/deKtnvB.png)
 [[Home]]
 ### Gameplay
-[[Blocks]]
-[[Items]]
+[[Blocks|Blocks]]
+[[Items|Items]]
 [[Mobs]]
 ### Development
 [[API]]

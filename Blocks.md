@@ -3,6 +3,6 @@
 
 Here you can will a preview and more detailed information about every block added by Project Lambda.
 ***
-[[Medical Repair Station]]  
 [[Charging Station]]  
-[[Laser Tripmine]]
+[[Laser Tripmine]]  
+[[Medical Repair Station]]

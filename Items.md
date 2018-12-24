@@ -3,4 +3,6 @@
 
 Here you will find a preview and more detailed information about every item added by Project Lambda.
 ***
+[[Battery]]
 [[HEV Suit]]
+[[Medkit]]

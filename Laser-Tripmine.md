@@ -1,3 +1,3 @@
 ![](https://i.imgur.com/vdA1Oj3.png)
 ***
-The laser tripmine is a high-tech wall-mounted anti-personnel mine. It detonates whenever any attempt to remove is made or when its emitted laser is tripped.
+The laser tripmine is a high-tech wall-mounted anti-personnel mine. It detonates whenever any attempt to remove it is made or when its emitted laser is tripped.

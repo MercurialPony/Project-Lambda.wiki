@@ -11,4 +11,4 @@
 |Stackable|No|
 |Item ID|`lambda:weapon.satchel.remote`|
 
-The Satchel Charge is an explosive demolition bag that can be remotely triggered by a special detonator.
+The Satchel Charge is an explosive demolition bag that can be remotely triggered by a special remote. It must be noted that the remote detonates all currently active satchel charges.

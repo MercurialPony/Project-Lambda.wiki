@@ -2,6 +2,7 @@
 ***
 |MK2 Grenade||
 |-|-|
+|Stackable|Yes, 64|
 |DPS|65|
 |Item ID|`lambda:weapon.grenade`|
 

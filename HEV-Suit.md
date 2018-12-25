@@ -1,5 +1,7 @@
 ![](https://i.imgur.com/sfLkBPr.png)
 ***
+> This article is currently incomplete.
+
 > Not all of the features described here are currently present in Project Lambda.
 
 The Hazardous Environment suit is a full-body hazardous materials suit developed at the Black Mesa Research Facility for use in hazardous environment conditions. It protects the wearer from all kinds of environmental damage and trauma, notifies the user about vital information via the heads-up display and a computer voice and provides a wide range of utilities. Additionally, the suit has an electrically hardened energy shield system which absorbs more than two-thirds of any damage experienced by the wearer, with a few exceptions. It can be charged using wall-mounted chargers or power modules.

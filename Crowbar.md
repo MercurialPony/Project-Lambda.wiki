@@ -1,7 +1,8 @@
-> This page is currently unfinished/lacking certain information.
+> This article is currently incomplete.
 
 |Crowbar||
 |-|-|
+|Stackable|No|
 |DPS|5|
 |RPM|-|
 |Item ID|`lambda:weapon.crowbar`|

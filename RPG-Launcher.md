@@ -2,6 +2,7 @@
 ***
 |RPG Launcher||
 |-|-|
+|Stackable|No|
 |DPS|65|
 |RPM|30|
 |Accuracy|0°|

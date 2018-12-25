@@ -2,7 +2,7 @@
 ***
 |H&K MP5||
 |-|-|
-|DPS|2|
+|DPS|<ul><li>2 (Primary)</li><li>33 (Secondary)</li></ul>|
 |RPM|<ul><li>600 (Primary)</li><li>60 (Secondary)</li></ul>|
 |Accuracy|3°|
 |Clip size|50|

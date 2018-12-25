@@ -5,7 +5,7 @@
 |DPS|4|
 |RPM|<ul><li>200 (Primary)</li><li>300 (Secondary)</li></ul>|
 |Accuracy|2°|
-|Clip size|17|
+|Capacity|17|
 |Ammo|9x19mm Parabellum, `lambda:ammo.pistol`|
 |Item ID|`lambda:weapon.pistol`|
 

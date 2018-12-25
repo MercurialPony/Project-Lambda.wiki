@@ -4,5 +4,17 @@
 Here you will find a preview and more detailed information about every item added by Project Lambda.
 ***
 [[Battery]]  
+[[Colt Python]]  
+[[Crossbow]]  
+[[Crowbar]]  
+[[Franchi SPAS-12]]  
+[[Glock 17]]  
+[[Gluon Gun]]  
+[[H&K MP5]]  
 [[HEV Suit]]  
-[[Medkit]]
+[[Hivehand]]  
+[[Medkit]]  
+[[MK2 Grenade]]
+[[RPG Launcher]]
+[[Satchel Charge]]
+[[Tau Cannon]]

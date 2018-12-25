@@ -5,7 +5,7 @@
 |DPS|2.5|
 |RPM|<ul><li>80 (Primary)</li><li>48 (Secondary)</li></ul>|
 |Accuracy|<ul><li>8° (Primary)</li><li>12° (Secondary)</li></ul>|
-|Clip size|8|
+|Capacity|8|
 |Ammo|12-Gauge Buckshot Shells, `lambda:ammo.shotgun`|
 |Item ID|`lambda:weapon.shotgun`|
 

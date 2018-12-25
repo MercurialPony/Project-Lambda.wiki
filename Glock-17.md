@@ -3,7 +3,7 @@
 |Glock 17||
 |-|-|
 |DPS|4|
-|RPM|<ul><li>200</li><li>300</li></ul>|
+|RPM|<ul><li>200 (Primary)</li><li>300 (Secondary)</li></ul>|
 |Spread|2°|
 |Clip size|17|
 |Ammo|<ul><li>9x19mm Parabellum</li><li>`lambda:ammo.pistol`</li></ul>|

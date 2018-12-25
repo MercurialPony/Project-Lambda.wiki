@@ -2,7 +2,7 @@
 ***
 > This article is currently incomplete.
 
-|Tripmine||
+|Laser Tripmine||
 |-|-|
 |Stackable|Yes, 64|
 |Tool||

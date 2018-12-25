@@ -2,6 +2,7 @@
 ***
 |Franchi SPAS-12||
 |-|-|
+|Stackable|No|
 |DPS|2.5|
 |RPM|<ul><li>80 (Primary)</li><li>48 (Secondary)</li></ul>|
 |Accuracy|<ul><li>8° (Primary)</li><li>12° (Secondary)</li></ul>|

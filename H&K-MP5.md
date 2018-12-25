@@ -2,6 +2,7 @@
 ***
 |H&K MP5||
 |-|-|
+|Stackable|No|
 |DPS|<ul><li>2 (Primary)</li><li>33 (Secondary)</li></ul>|
 |RPM|<ul><li>600 (Primary)</li><li>60 (Secondary)</li></ul>|
 |Accuracy|3°|

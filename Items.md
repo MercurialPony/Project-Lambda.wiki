@@ -10,7 +10,7 @@ Here you will find a preview and more detailed information about every item adde
 [[Franchi SPAS-12]]  
 [[Glock 17]]  
 [[Gluon Gun]]  
-[[H&K-MP5]]  
+[[H&K MP5]]  
 [[HEV Suit]]  
 [[Hivehand]]  
 [[Medkit]]  

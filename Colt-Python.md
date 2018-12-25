@@ -2,6 +2,7 @@
 ***
 |Colt Python||
 |-|-|
+|Stackable|No|
 |DPS|11|
 |RPM|80|
 |Accuracy|1°|

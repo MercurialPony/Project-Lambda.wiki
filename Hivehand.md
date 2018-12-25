@@ -2,6 +2,7 @@
 ***
 |Hivehand||
 |-|-|
+|Stackable|No|
 |DPS|3|
 |RPM|<ul><li>240 (Primary)</li><li>600 (Secondary)</li></ul>|
 |Accuracy|0°|

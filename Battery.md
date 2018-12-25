@@ -2,7 +2,7 @@
 ***
 |Battery||
 |-|-|
-|Stackable|YES|
+|Stackable|Yes, 64|
 |Power|15|
 |Item ID|`lambda:weapon.battery`|
 

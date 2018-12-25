@@ -4,6 +4,6 @@
 |-|-|
 |Stackable|Yes, 64|
 |Health|15|
-|Item ID|`lambda:weapon.medkit`|
+|Item ID|`lambda:medkit`|
 
 The medkit is a kit containing medical equipment to treat emergencies, often found scattered around high-risk areas where immediate medical attention might be needed to prevent death. It can restore up to 15 health to the user.

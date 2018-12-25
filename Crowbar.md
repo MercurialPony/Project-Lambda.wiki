@@ -1,4 +1,4 @@
-> This page is currently unfinished.
+> This page is currently unfinished/lacking certain information.
 
 |Crowbar||
 |-|-|

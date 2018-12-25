@@ -2,7 +2,7 @@
 ***
 |Medkit||
 |-|-|
-|Stackable|No|
+|Stackable|Yes, 64|
 |Health|15|
 |Item ID|`lambda:weapon.medkit`|
 

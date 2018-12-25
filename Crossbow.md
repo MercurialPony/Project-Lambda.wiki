@@ -5,7 +5,7 @@
 |DPS|14|
 |RPM|80|
 |Accuracy|0°|
-|Clip size|5|
+|Capacity|5|
 |Ammo|Feathered Dart Magazine, `lambda:ammo.crossbow`|
 |Item ID|`lambda:weapon.crossbow`|
 

@@ -12,7 +12,7 @@
 |Flammable||
 |Luminance||
 |Drops||
-|Capacity|70|
-|Block ID|`lambda:charger.power`|
+|DPS|65|
+|Block ID|`lambda:weapon.tripmine`|
 
 The laser tripmine is a high-tech wall-mounted anti-personnel mine. It instantly detonates whenever any attempt to remove it is made or when its emitted laser is tripped.

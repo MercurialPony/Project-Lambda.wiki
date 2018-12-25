@@ -5,7 +5,7 @@
 |DPS|11|
 |RPM|80|
 |Accuracy|1°|
-|Clip size|6|
+|Capacity|6|
 |Ammo|.357 Magnum Rounds, `lambda:ammo.revolver`|
 |Item ID|`lambda:weapon.revolver`|
 

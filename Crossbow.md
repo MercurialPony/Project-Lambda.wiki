@@ -2,6 +2,7 @@
 ***
 |Crossbow||
 |-|-|
+|Stackable|No|
 |DPS|14|
 |RPM|80|
 |Accuracy|0°|

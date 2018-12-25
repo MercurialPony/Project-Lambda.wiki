@@ -2,6 +2,7 @@
 ***
 |Glock 17||
 |-|-|
+|Stackable|No|
 |DPS|4|
 |RPM|<ul><li>200 (Primary)</li><li>300 (Secondary)</li></ul>|
 |Accuracy|2°|

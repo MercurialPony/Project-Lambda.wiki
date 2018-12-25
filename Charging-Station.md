@@ -8,6 +8,7 @@
 |Tool||
 |Hardness||
 |Blast Resistance||
+|Transparency||
 |Flammable||
 |Luminance||
 |Drops||

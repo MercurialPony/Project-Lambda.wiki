@@ -1,3 +1,17 @@
 ![](https://i.imgur.com/OZiueg5.png)
 ***
+> This article is currently incomplete.
+
+|Charging Station||
+|-|-|
+|Stackable|Yes, 64|
+|Tool||
+|Hardness||
+|Blast Resistance||
+|Flammable||
+|Luminance||
+|Drops||
+|Capacity|70|
+|Block ID|`lambda:charger.power`|
+
 The charging station is a wall-mounted device found throughout the Black Mesa facility that is used to slowly replenish the user's suit power. It is activated by holding the 'use' key. It has a limited capacity of 70 power and cannot be reused after being depleted.

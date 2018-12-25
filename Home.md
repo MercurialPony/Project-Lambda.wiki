@@ -1,5 +1,4 @@
 ![](https://i.imgur.com/deKtnvB.png)
-***
 > This wiki is currently under construction.  
 If you find any mistakes, please report them to the author of the mod, [Melonslise](https://github.com/Melonslise).
 

@@ -2,7 +2,7 @@
 ***
 > This article is currently incomplete.
 
-|Charging Station||
+|Medical Repair Station||
 |-|-|
 |Stackable|Yes, 64|
 |Tool||

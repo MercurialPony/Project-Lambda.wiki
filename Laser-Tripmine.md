@@ -2,7 +2,7 @@
 ***
 > This article is currently incomplete.
 
-|Charging Station||
+|Tripmine||
 |-|-|
 |Stackable|Yes, 64|
 |Tool||

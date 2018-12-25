@@ -2,6 +2,7 @@
 ***
 |Tau Cannon||
 |-|-|
+|Stackable|No|
 |DPS|Between 6 and 84 (depending on charge)|
 |RPM|300 (Primary)|
 |Accuracy|Between 1° and 3.6° (depending on charge)|

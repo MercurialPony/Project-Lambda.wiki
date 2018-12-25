@@ -2,6 +2,7 @@
 ***
 |Gluon Gun||
 |-|-|
+|Stackable|No|
 |DPS|4|
 |RPM|600|
 |Accuracy|0°|

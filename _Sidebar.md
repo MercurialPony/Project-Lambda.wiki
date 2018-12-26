@@ -5,6 +5,6 @@
 [[Mobs]]
 ### Development
 [[API]]
-[[Changelog]]
-[[Known Bugs]]
+[[Changelog]]  
+[[Known Bugs]]  
 [[Planned Features]]

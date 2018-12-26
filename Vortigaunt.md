@@ -1,5 +1,7 @@
 ![](https://i.imgur.com/hoBas3g.png)
 ***
+> This article is currently incomplete.
+
 |Vortigaunt||
 |-|-|
 |Health|20 (![](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/a/a7/Heart.svg?version=bda6b1af2e973a710a075d05b9cba7fc) x 10)|

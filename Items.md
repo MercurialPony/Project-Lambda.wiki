@@ -18,5 +18,5 @@ Here you will find a preview and more detailed information about every item adde
 [[RPG Launcher]]  
 [[Satchel Charge]]  
 [[Sentry Gun]]  
-[[Snark Hive]]  
+[[Snark Hive|Snark]]  
 [[Tau Cannon]]

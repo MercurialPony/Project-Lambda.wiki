@@ -1,1 +1,1 @@
-> This article is currently incomplete.
+> This article is currently incomplete and needs to be expanded.

@@ -3,3 +3,10 @@
 
 Here you can find a preview and more detailed information about every mob added by Project Lambda.
 ***
+[[Barnacle]]  
+[[Headcrab]]  
+[[Headcrab Zombie]]  
+[[Houndeye]]  
+[[Sentry Gun]]  
+[[Snark]]  
+[[Vortigaunt]]

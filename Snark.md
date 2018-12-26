@@ -13,4 +13,4 @@
 
 The Snark is a small alien life form which doubles as a biological weapon. They are small, beetle-like creatures with four legs, a single green eye, and a thick, dark red, segmented shell. They are social and highly territorial, making nests and protecting them at all costs. The nests can be picked up and thrown at enemies. When their nest is threatened, Snarks will leap out and charge at their intruder, bouncing around madly and biting with their sharp beaks. After 20 seconds Snarks explode, spraying acid everywhere.
 ## Trivia
-* Snarks emit a higher pitches squeak the longer they are alive with each bite.
+* Snarks emit a higher pitched squeak the longer they are alive with each bite.

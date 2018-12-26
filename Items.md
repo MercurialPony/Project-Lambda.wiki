@@ -17,6 +17,6 @@ Here you will find a preview and more detailed information about every item adde
 [[MK2 Grenade]]  
 [[RPG Launcher]]  
 [[Satchel Charge]]  
-[[Sentry Gun]]
-[[Snark Hive]]
+[[Sentry Gun]]  
+[[Snark Hive]]  
 [[Tau Cannon]]

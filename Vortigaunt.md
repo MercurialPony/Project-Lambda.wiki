@@ -9,7 +9,7 @@
 |Size|Width: 0.8, Height: 1.8|
 |Drops|None|
 |Experience||
-|Entity ID|`lambda:lambda.vortigaunt`|
+|Entity ID|`lambda:vortigaunt`|
 
 The Vortigaunts are an extra-dimensional alien species. The Vortigaunts are an enslaved race in an alternative dimension called Xen, subservient to a large creature called the Nihilanth, which itself is a slave to undisclosed masters.  
 Vortigaunts are shown as a very communal and cultural race, believing in a force that binds the fabric of the universe and each Vortigaunt together, as well as producing a tradition of poetry and music. Vortigaunts also display the ability to summon and command electrical energy without the need for technology. This ability is used for various activities, such as a means of attack, powering electrical equipment, and healing.

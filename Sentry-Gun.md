@@ -9,6 +9,6 @@
 |Size|Width: 0.7, Height: 1.5|
 |Drops|None|
 |Experience||
-|Entity ID|`lambda:lambda.sentry`|
+|Entity ID|`lambda:sentry`|
 
 The HECU Sentry Gun is a fully autonomous weapon. Sentry Guns are commonly used by the HECU, and Black Ops, to guard areas of strategic value. It consists of a powerful machine gun built onto a tripod, mounted on a turntable unit allowing it a 360° field of view.

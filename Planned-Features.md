@@ -2,7 +2,7 @@
 * Rewrite and optimize the entity AI.
 * Add a config.
 * Reduce network usage, amount of packets.
-* Add a cap to the amount of blocks that can be penetrated by a bullet.]
+* Add a cap to the amount of blocks that can be penetrated by a bullet.
 * Add an overload feature to the Tau cannon.
 * Add more HUD features to the HEV suit (like ammo icons, damage direction, pickup notifications, etc.)
 * Add shader compatibility.

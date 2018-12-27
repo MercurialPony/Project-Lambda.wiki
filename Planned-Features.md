@@ -1,4 +1,4 @@
-> This article is currently incomplete and needs to be expanded.
+> This article is currently incomplete.
 * Rewrite and optimize the entity AI.
 * Add a config.
 * Reduce network usage, amount of packets.

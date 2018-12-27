@@ -15,3 +15,4 @@
 * Add a suit flashlight.
 * Add the Xen dimension.
 * Add long jump module for HEV suit.
+* Rotate correct part in the Tau cannon.

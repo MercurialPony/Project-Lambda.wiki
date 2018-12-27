@@ -14,3 +14,4 @@
 * Add own damage sources and death messages.
 * Add a suit flashlight.
 * Add a xen dimension.
+* Add long jump module for HEV suit.

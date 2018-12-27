@@ -9,6 +9,6 @@
 |Size|Width: 0.8, Height: 1|
 |Drops|bone (33%)|
 |Experience||
-|Entity ID|`lambda:lambda.barnacle`|
+|Entity ID|`lambda:barnacle`|
 
 The Barnacle is a carnivorous stationary ceiling-dwelling alien life form. A Barnacle is little more than a large mouth full of two rows of sharp teeth, with a long string-like appendage dangling out of its maw. The Barnacle uses its "tongue" to snare and lift prey items. On its tongue is a very strong natural adhesive (such as cilia/setae) that can bond to whatever it comes in contact with. Barnacles do not appear to possess any degree of intelligence - instead of actively hunting prey, they feed by reacting to external stimulus. Barnacles cannot differentiate between living and inorganic items that become stuck to their tongues, and can be tricked into hauling in debris. Barnacles attach themselves to ceilings or the undersides of overhangs, from which they lower their sticky tongues. Although Barnacles can be found in a wide array of environments, they seem to prefer damp areas.

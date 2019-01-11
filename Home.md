@@ -6,4 +6,4 @@ If you find any mistakes or have any suggestions, please report them to the auth
 
 Project Lambda is an ambitious project aiming to re-create the classic shooter masterpiece, Half-Life, often debated to be the best game of all time that revolutionized its genre, in Minecraft. It is a complete rewrite and overhaul of [LambdaCraft](https://github.com/LambdaInnovation/LambdaCraft-Legacy), permission for which was kindly granted by its owner [KSkun](https://github.com/KSkun).
 
-This wiki will help you get familiarized with all aspects of the mod, in terms of both gameplay and features as well as the API this mod brings alongside.
+This wiki will help you get familiarized with all aspects of the mod as well as other technical information such as planned features and the changelog.

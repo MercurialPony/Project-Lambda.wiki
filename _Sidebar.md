@@ -4,6 +4,5 @@
 [[Items]]  
 [[Mobs]]
 ### Development
-[[API]]  
 [[Changelog]]  
 [[Planned Features]]
